@@ -19,7 +19,7 @@ By lunch, the shared drive is full of files with strange extensions, and a text 
 
 That is a ransomware attack, and it is one of the most costly threats facing homes and businesses today. Ransomware is a type of malware that blocks access to your [data recovery Riyadh](https://datarecovery-sa.com/en/) or device until a ransom is paid. 
 
-But "ransomware" is not one thing. Knowing [what is ransomware](https://datarecovery-sa.com/blog/en/what-is-ransomware/) types helps you judge how serious an incident is, what the attackers actually have, and which response makes sense.
+But "ransomware" is not one thing. Knowing [what is ransomware](https://datarecovery-sa.com/blog/en/ransomware-in-riyadh/) types are helps you judge how serious an incident is, what the attackers actually have, and which response makes sense.
 
 This guide walks through each type, the families that made headlines, how to identify the ransomware type that hit you, and the basics of ransomware protection, removal and recovery.
 
