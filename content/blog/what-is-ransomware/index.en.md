@@ -5,8 +5,8 @@ description: "Hit by a ransomware attack? See how ransomware works, the early wa
 focus_keyword: "Ransomware"
 slug: "what-is-ransomware"
 date: "2026-11-19T01:01:00+02:00"
-draft: false
-archived: false
+draft: true
+archived: true
 categories:
   - "ransomware"
 featured_image: "ransomware-cybersecurity-threat-explained.webp"
