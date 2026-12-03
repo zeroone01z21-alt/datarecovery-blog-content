@@ -64,6 +64,8 @@ Most ransomware attacks still need a person to open the door. These habits close
 6. **Use a VPN on public Wi-Fi**. Cafe and airport networks make devices easier to attack. Avoid sensitive tasks there, or connect through a reputable VPN.
 7. **Use strong, unique passwords and MFA**. A password manager makes long, unique passwords painless. Multi-factor authentication or passkeys mean a stolen password alone isn't enough to get in.
 
+Know More: [Ransomware Types](https://datarecovery-sa.com/blog/en/ransomware-types/)
+
 ## Technical defenses that save your data
 
 Habits reduce the odds of an infection. Technical defenses limit the damage when one gets through. Security professionals call this "defense in depth": several layers, so one failure doesn't become a disaster. Organizations can map each layer to the free CIS Critical Security Controls from the Center for Internet Security.
