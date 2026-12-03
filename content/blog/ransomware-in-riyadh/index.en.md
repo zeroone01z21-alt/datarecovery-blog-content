@@ -108,6 +108,8 @@ It depends. Powering off can stop the spread, but it also wipes evidence stored 
 
 **In a business**, don't mass shut down servers based on a general guide like this one; follow your incident response lead.
 
+**Know More**: [How to Prevent Ransomware and Save Your Data](https://datarecovery-sa.com/blog/en/how-to-prevent-ransomware/)
+
 ### Should You Pay the Ransom?
 
 Law enforcement agencies, including the FBI, advise against paying. Payment doesn't guarantee you'll get a working decryption key, it doesn't stop the attackers from leaking stolen data, and it funds the next attack. 
