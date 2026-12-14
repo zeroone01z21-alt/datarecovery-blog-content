@@ -110,7 +110,7 @@ featured_image_alt: "إزالة فيروس الفدية نهائياً"
 
 تواصل الآن مع فريق Zero2One لاستعادة البيانات لفحص الحالة وتقديم حلول استرجاع آمنة دون فقدان البيانات أو دفع الفدية.
 
-- [**ابدأ تقييم الحالة←**](https://datarecovery-sa.com/ransomware/assessment/)
+- [**ابدأ تقييم الحالة ←**](https://datarecovery-sa.com/ransomware/assessment/)
 - [**ماذا أفعل الآن؟**](https://datarecovery-sa.com/ransomware/first-steps/)
 
 ## **متى تحتاج مساعدة متخصصة بدلاً من المحاولة الذاتية؟**
