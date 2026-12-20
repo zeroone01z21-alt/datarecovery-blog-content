@@ -17,13 +17,13 @@ Picture an ordinary Sunday morning in Riyadh. The accounts team logs in and canâ
 
 By midday the company learns two things: its data is encrypted, and someone outside the building has already copied it.
 
-That is what a Qilin [ransomware attack](Ransomware Attack) looks like from the inside. Qilin has grown from a little-known operation into one of the biggest names in cybercrime.
+That is what a Qilin (Ransomware Attack) looks like from the inside. Qilin has grown from a little-known operation into one of the biggest names in cybercrime.
 
 This guide explains what Qilin is, how its attacks work, why Saudi organisations are on its radar, and what you can do before and after an incident.
 
 ## What Is Qilin Ransomware?
 
-Qilin, also known as Agenda, is a Russian-speaking ransomware-as-a-service (RaaS) operation that first appeared in 2022. It launched under the Agenda name in August 2022 and was renamed Qilin the following month.
+Qilin, also known as Agenda, is a Russian speaking [ransomware](https://datarecovery-sa.com/blog/en/ransomware-in-riyadh/) as a service (RaaS) operation that first appeared in 2022. It launched under the Agenda name in August 2022 and was renamed Qilin the following month.
 
 Its first victim appeared on its darknet leak site in October 2022, and activity has grown steadily since.
 
