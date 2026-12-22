@@ -110,6 +110,8 @@ In other cases, specialist recovery techniques may be able to retrieve part of t
 
 The actual recovery potential cannot be confirmed until the affected systems have been properly assessed.
 
+One case our team documented: [43,380 files encrypted with the .rox extension on a client's machine in Saudi Arabia](https://datarecovery-sa.com/en/case-studies/rox-ransomware-43000-files/), decrypted with a tool the team built and without paying a ransom. One result does not mean every case can be decrypted.
+
 ## 8. Avoid random recovery software
 
 After a ransomware attack, users may download several recovery applications and test them directly on the affected drive.

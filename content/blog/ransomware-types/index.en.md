@@ -168,6 +168,8 @@ Ransomware removal with a reputable security tool, or a clean reinstall, gets ri
 
 Ransomware recovery means restoring from clean backups, using a free decryptor if one exists, or working with a professional data recovery team. Only restore after the infection is fully removed, or the backups will be encrypted too.
 
+When no public decryptor exists, specialist analysis sometimes finds another way. Our [documented .rox ransomware case](https://datarecovery-sa.com/en/case-studies/rox-ransomware-43000-files/) shows one example; the outcome depends on the strain and how it was used.
+
 ### Report
 
 Report the incident to the authorities. In the US, CISA's StopRansomware program and the FBI's IC3 accept reports; if personal data was stolen, data protection rules may also require notifying affected people.

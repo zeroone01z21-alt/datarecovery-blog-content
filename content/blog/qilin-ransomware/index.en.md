@@ -222,6 +222,8 @@ Most attacks begin with phishing emails, stolen or leaked credentials, exposed R
 
 Currently there’s no free public decryptor for Qilin. Recovery usually depends on clean, isolated backups. A specialist can still assess the case before you make any decision.
 
+Results differ from one strain to another. Our team has [decrypted files locked by a different ransomware, .rox](https://datarecovery-sa.com/en/case-studies/rox-ransomware-43000-files/), but that does not apply to Qilin.
+
 ### Should we pay the Qilin ransom?
 
 Paying doesn’t guarantee your data comes back or that stolen data won’t be leaked, and it funds future attacks. Speak to incident response specialists, legal advisers and the relevant authorities before considering it.

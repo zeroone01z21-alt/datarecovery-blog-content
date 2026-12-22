@@ -175,6 +175,8 @@ On Android, ransomware usually arrives through apps installed from outside Googl
 
 If you have no usable backup, a specialist may still recover data from shadow copies, partly encrypted files, database fragments or the drives themselves.
 
+In some cases the encryption itself can be undone, as in [this documented .rox case in Saudi Arabia](https://datarecovery-sa.com/en/case-studies/rox-ransomware-43000-files/), where 43,380 files were decrypted without paying. That depends on the strain and cannot be assumed in advance.
+
 ## **Ransomware and Saudi regulations**
 
 For organizations dealing with ransomware in Saudi Arabia, the [National Cybersecurity Authority](https://nca.gov.sa/)'s Essential Cybersecurity Controls (ECC) apply to government entities and critical-infrastructure operators. 
@@ -254,4 +256,4 @@ Install system updates regularly, and back up your photos and contacts to the cl
 
 That depends on your sector. Entities covered by the NCA's ECC must keep controls such as backups, patching and incident response. 
 
-SAMA-regulated firms follow the SAMA Cyber Security Framework. Any business that holds personal data falls under PDPL and must report qualifying breaches to SDAIA [source needed for deadline]. Ask a qualified advisor which rules apply to you.
+SAMA-regulated firms follow the SAMA Cyber Security Framework. Any business that holds personal data falls under PDPL and must report qualifying breaches to SDAIA. Ask a qualified advisor which rules apply to you.

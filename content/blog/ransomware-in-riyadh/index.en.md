@@ -72,7 +72,7 @@ Even once encryption has started, the attacker's movement can still be traced: m
 
 ## Ransomware Extensions
 
-![](ransomware-extensions.webp)
+![Ransomware families: Qilin, Midnight/Endpoint, FunkSec, Phobos/8Base, DoNex, Homuwitch, Black Basta, Rhysida, LockBit 3.0, Akira, Ragnar and BianLian](ransomware-extensions.webp)
 
 One of the quickest clues is the extension added to your encrypted files. Some ransomware families use a fixed extension, while others generate random ones, so treat this list as a starting point rather than a definitive guide.
 
@@ -269,6 +269,8 @@ With those in place, a ransomware attack becomes an inconvenience you can recove
 ### Can you recover files after a ransomware attack without paying?
 
 **Often, yes**. Restore from clean backups, check No More Ransom for a free decryptor, and look for cloud file versions or shadow copies that may have survived. A professional assessment can tell you what's realistic.
+
+For a real example, read how our team [decrypted 43,380 .rox files without a ransom payment](https://datarecovery-sa.com/en/case-studies/rox-ransomware-43000-files/). Every case is different, so treat it as an example and not a promise.
 
 ### Does antivirus stop ransomware?
 

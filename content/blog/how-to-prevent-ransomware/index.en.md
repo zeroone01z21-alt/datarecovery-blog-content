@@ -231,6 +231,8 @@ As often as you can afford to lose data. Daily automatic backups suit most homes
 
 Removing ransomware stops further damage but does not decrypt files. To get them back you need clean backups, a free decryptor for that specific strain, or professional recovery help.
 
+Our [.rox case study](https://datarecovery-sa.com/en/case-studies/rox-ransomware-43000-files/) shows what professional help can look like: 43,380 files decrypted without paying a ransom. Not every strain can be decrypted, which is why prevention comes first.
+
 ### Should I pay the ransom?
 
 Authorities such as the FBI and CISA advise against it. Payment doesn't guarantee a working key or that stolen data will be deleted, and it funds future attacks.
@@ -240,4 +242,4 @@ Authorities such as the FBI and CISA advise against it. Payment doesn't guarante
 - [CISA: StopRansomware](https://www.cisa.gov/stopransomware)
 - [CIS Critical Security Controls](https://www.cisecurity.org/controls)
 - [The No More Ransom Project](https://www.nomoreransom.org)
-- IBM, Cost of a Data Breach Report 2023 (cited in the source document).
+- IBM, Cost of a Data Breach Report 2023.
