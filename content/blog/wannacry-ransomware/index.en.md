@@ -2,7 +2,7 @@
 title: "WannaCry Ransomware: How to Recover Your Data in Saudi Arabia"
 meta_title: "WannaCry Ransomware: How It Works & How to Recover Files"
 description: "What is WannaCry ransomware, who made it and how does it spread? Learn how to block it and what your file recovery options are in Saudi Arabia."
-focus_keyword: "WannaCry Ransomware"
+focus_keyword: "wannacry ransomware"
 slug: "wannacry-ransomware"
 date: "2026-12-23T00:17:00+02:00"
 draft: false
