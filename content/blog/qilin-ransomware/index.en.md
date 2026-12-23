@@ -31,6 +31,8 @@ The name comes from Chinese mythology, where the qilin is a creature that combin
 
 Researchers tie it to Russian-speaking cybercriminals. Security vendors track it under other names too. Blackpoint lists Gold Feather, Phantom Mantis and Water Galura as aliases.
 
+**Read More**: [WannaCry Ransomware](https://datarecovery-sa.com/blog/en/wannacry-ransomware/)
+
 ### Hit by a ransomware attack?
 
 The examination result is the basis of the estimate. Recovery chances differ from one case to another.
@@ -221,8 +223,6 @@ Most attacks begin with phishing emails, stolen or leaked credentials, exposed R
 ### Can Qilin-encrypted files be decrypted for free?
 
 Currently there’s no free public decryptor for Qilin. Recovery usually depends on clean, isolated backups. A specialist can still assess the case before you make any decision.
-
-Results differ from one strain to another. Our team has [decrypted files locked by a different ransomware, .rox](https://datarecovery-sa.com/en/case-studies/rox-ransomware-43000-files/), but that does not apply to Qilin.
 
 ### Should we pay the Qilin ransom?
 
