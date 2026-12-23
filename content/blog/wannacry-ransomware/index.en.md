@@ -21,18 +21,16 @@ Unlike most ransomware, it spreads by itself from one unpatched computer to the 
 
 At [01 data recovery in saudi](https://datarecovery-sa.com/en/) will explains in plain language how the WannaCry virus works, who made it, how to block it, and what you can realistically do if your files are already locked.
 
-### WannaCry at a glance
-
-first read the table below:
+## WannaCry at a glance
 
 | **Question** | **Short answer** |
-| When did the attack start? | 12 May 2017 |
-| What does it infect? | Windows computers missing the MS17-010 update |
-| How many were hit? | More than 200,000 computers in about 150 countries |
-| How much did it demand? | About $300 in Bitcoin, rising to $600 |
-| Who was blamed? | North Korea, by the US and UK governments. North Korea denies it |
-| Who stopped it? | Security researcher Marcus Hutchins |
-| Is it still around? | Yes, mostly as broken copies on old, unpatched systems |
+| **When did the attack start?** | 12 May 2017 |
+| **What does it infect?** | Windows computers missing the MS17-010 update |
+| **How many were hit?** | More than 200,000 computers in about 150 countries |
+| **How much did it demand?** | About $300 in Bitcoin, rising to $600 |
+| **Who was blamed?** | North Korea, by the US and UK governments. North Korea denies it |
+| **Who stopped it?** | Security researcher Marcus Hutchins |
+| **Is it still around?** | Yes, mostly as broken copies on old, unpatched systems |
 
 **Figures**: [Wikipedia](https://en.wikipedia.org/wiki/WannaCry_ransomware_attack), [Cloudflare](https://www.cloudflare.com/learning/security/ransomware/wannacry-ransomware/), [Dark Reading](https://www.darkreading.com/endpoint/wannacry-detections-at-an-all-time-high/d/d-id/1335848).
 
