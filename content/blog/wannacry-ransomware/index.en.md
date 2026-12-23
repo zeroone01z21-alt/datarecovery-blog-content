@@ -23,6 +23,8 @@ At [01 data recovery in saudi](https://datarecovery-sa.com/en/) will explains in
 
 ### WannaCry at a glance
 
+first read the table below:
+
 | **Question** | **Short answer** |
 | When did the attack start? | 12 May 2017 |
 | What does it infect? | Windows computers missing the MS17-010 update |
@@ -32,7 +34,7 @@ At [01 data recovery in saudi](https://datarecovery-sa.com/en/) will explains in
 | Who stopped it? | Security researcher Marcus Hutchins |
 | Is it still around? | Yes, mostly as broken copies on old, unpatched systems |
 
-Figures: [Wikipedia](https://en.wikipedia.org/wiki/WannaCry_ransomware_attack), [Cloudflare](https://www.cloudflare.com/learning/security/ransomware/wannacry-ransomware/), [Dark Reading](https://www.darkreading.com/endpoint/wannacry-detections-at-an-all-time-high/d/d-id/1335848).
+**Figures**: [Wikipedia](https://en.wikipedia.org/wiki/WannaCry_ransomware_attack), [Cloudflare](https://www.cloudflare.com/learning/security/ransomware/wannacry-ransomware/), [Dark Reading](https://www.darkreading.com/endpoint/wannacry-detections-at-an-all-time-high/d/d-id/1335848).
 
 ## What Is WannaCry?
 
@@ -62,7 +64,9 @@ That was good news in 2017, but it isn’t a guarantee today. An old Windows PC 
 
 **The US and UK governments blame North Korea**, which denies any involvement. Many researchers link the attack to a hacking team known as the Lazarus Group.
 
-In September 2018, the US Department of Justice charged Park Jin Hyok, a North Korean programmer, over a series of attacks that included WannaCry. Two more men were charged in 2021. Nobody has been convicted, and some researchers still dispute who the creator of WannaCry really was.
+In September 2018, the US Department of Justice charged Park Jin Hyok, a North Korean programmer, over a series of attacks that included WannaCry. 
+
+Two more men were charged in 2021. Nobody has been convicted, and some researchers still dispute who the creator of WannaCry really was.
 
 ### Who Stopped WannaCry?
 
