@@ -252,6 +252,8 @@ The biggest attacks show how ransomware has evolved from mass email campaigns to
 
 **Dodd Group (October 2025)**: The Lynx group reportedly breached the UK Ministry of Defence contractor, stole about 4 TB of data, including files linked to military bases, then deployed ransomware and leaked documents.
 
+**Read More**: [WannaCry Ransomware](https://datarecovery-sa.com/blog/en/wannacry-ransomware/)
+
 ### Conclusion
 
 A ransomware attack is designed to make you panic: the deadline, the countdown, the locked files. The organizations and households that recover best are the ones that slow down, isolate the damage, preserve evidence and work from a plan.
