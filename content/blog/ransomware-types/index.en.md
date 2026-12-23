@@ -73,6 +73,8 @@ Instead of encrypting files, a locker shuts you out of the device. A full-screen
 
 **Worth knowing**: Petya is often listed here because it locks the whole disk at boot level, but it does this by encrypting the drive's master file table, so it behaves like a hybrid of locker and crypto ransomware.
 
+**Read More**: [WannaCry Ransomware](https://datarecovery-sa.com/blog/en/wannacry-ransomware/)
+
 ### 3. Leakware, doxware and double extortion
 
 Leakware, also called doxware, exfiltrationware or extortionware, copies sensitive data out of the network before encrypting anything. The threat changes from "you will lose your files" to "everyone will see your files".
@@ -167,8 +169,6 @@ Ransomware removal with a reputable security tool, or a clean reinstall, gets ri
 ### Recover
 
 Ransomware recovery means restoring from clean backups, using a free decryptor if one exists, or working with a professional data recovery team. Only restore after the infection is fully removed, or the backups will be encrypted too.
-
-When no public decryptor exists, specialist analysis sometimes finds another way. Our [documented .rox ransomware case](https://datarecovery-sa.com/en/case-studies/rox-ransomware-43000-files/) shows one example; the outcome depends on the strain and how it was used.
 
 ### Report
 
