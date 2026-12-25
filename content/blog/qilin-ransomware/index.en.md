@@ -61,6 +61,8 @@ Not all ransomware works the same way, so knowing the main ransomware types help
 
 Qilin falls into the last two groups. It’s a RaaS platform built around double extortion.
 
+**Read More**: [REvil Ransomware](https://datarecovery-sa.com/blog/en/revil-ransomware/)
+
 ## How Big Is the Qilin Threat Today?
 
 Qilin is no longer a niche group. It claimed 1,358 victims between April 2025 and March 2026, a 443% rise on the previous 12 months, which made it roughly one in every five to six publicly disclosed ransomware victims worldwide. 
