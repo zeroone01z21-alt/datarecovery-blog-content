@@ -74,7 +74,11 @@ That address turned out to be a “kill switch”. Whenever the malware could re
 
 ## How Does WannaCry Work?
 
-WannaCry works by entering through a hole in Windows file sharing, locking your files, and then looking for the next computer. Think of a burglar who finds one unlocked door in a building, changes the locks inside, and then tries every other door on the street.
+WannaCry works by entering through a hole in Windows file sharing, locking your files, and then looking for the next computer. 
+
+Think of a burglar who finds one unlocked door in a building, changes the locks inside, and then tries every other door on the street.
+
+**Read More**: [REvil Ransomware](https://datarecovery-sa.com/blog/en/revil-ransomware/)
 
 ### How WannaCry Ransomware Works, Step by Step
 
