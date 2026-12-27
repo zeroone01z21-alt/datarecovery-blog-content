@@ -13,13 +13,11 @@ featured_image: "qilin-ransomware.webp"
 featured_image_alt: "Qilin Ransomware"
 ---
 
-Picture an ordinary Sunday morning in Riyadh. The accounts team logs in and can’t open a single invoice. The shared drive is full of files with strange extensions, and a text file called a ransom note is sitting on every desktop.
-
 By midday the company learns two things: its data is encrypted, and someone outside the building has already copied it.
 
 That is what a Qilin (Ransomware Attack) looks like from the inside. Qilin has grown from a little-known operation into one of the biggest names in cybercrime.
 
-This guide explains what Qilin is, how its attacks work, why Saudi organisations are on its radar, and what you can do before and after an incident.
+What Qilin is, how its attacks work, why Saudi organisations are on its radar, and what you can do before and after an incident.
 
 ## What Is Qilin Ransomware?
 
@@ -31,7 +29,7 @@ The name comes from Chinese mythology, where the qilin is a creature that combin
 
 Researchers tie it to Russian-speaking cybercriminals. Security vendors track it under other names too. Blackpoint lists Gold Feather, Phantom Mantis and Water Galura as aliases.
 
-**Read More**: [WannaCry Ransomware](https://datarecovery-sa.com/blog/en/wannacry-ransomware/) | [Ryuk Ransomware](https://datarecovery-sa.com/blog/en/ryuk-ransomware/)
+**Read More**: [WannaCry Ransomware](https://datarecovery-sa.com/blog/en/wannacry-ransomware/) | [Ryuk Ransomware](https://datarecovery-sa.com/blog/en/ryuk-ransomware/) | [LockBit Ransomware](https://datarecovery-sa.com/blog/en/lockbit-ransomware/)
 
 ### Hit by a ransomware attack?
 
