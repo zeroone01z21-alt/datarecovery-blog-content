@@ -42,7 +42,7 @@ At [01 data recovery in saudi](https://datarecovery-sa.com/en/) will explains in
 
 People often say “WannaCry virus”, and that’s fine in everyday conversation. Technically it’s a worm, because a virus usually needs you to open something. The WannaCry malware doesn’t need your help.
 
-**Read More**: [Qilin Ransomware](https://datarecovery-sa.com/blog/en/qilin-ransomware/)
+**Read More**: [Qilin Ransomware](https://datarecovery-sa.com/blog/en/qilin-ransomware/) | [LockBit Ransomware](https://datarecovery-sa.com/blog/en/lockbit-ransomware/)
 
 ## What Happened in the WannaCry Attack?
 
