@@ -31,7 +31,7 @@ The name comes from Chinese mythology, where the qilin is a creature that combin
 
 Researchers tie it to Russian-speaking cybercriminals. Security vendors track it under other names too. Blackpoint lists Gold Feather, Phantom Mantis and Water Galura as aliases.
 
-**Read More**: [WannaCry Ransomware](https://datarecovery-sa.com/blog/en/wannacry-ransomware/)
+**Read More**: [WannaCry Ransomware](https://datarecovery-sa.com/blog/en/wannacry-ransomware/) | [Ryuk Ransomware](https://datarecovery-sa.com/blog/en/ryuk-ransomware/)
 
 ### Hit by a ransomware attack?
 
