@@ -61,7 +61,7 @@ Not all ransomware works the same way, so knowing the main ransomware types help
 
 Qilin falls into the last two groups. It’s a RaaS platform built around double extortion.
 
-**Read More**: [REvil Ransomware](https://datarecovery-sa.com/blog/en/revil-ransomware/)
+**Read More**: [REvil Ransomware](https://datarecovery-sa.com/blog/en/revil-ransomware/) | [Ryuk Ransomware](https://datarecovery-sa.com/blog/en/ryuk-ransomware/)
 
 ## How Big Is the Qilin Threat Today?
 
