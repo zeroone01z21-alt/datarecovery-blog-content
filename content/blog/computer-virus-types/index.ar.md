@@ -115,13 +115,9 @@ featured_image_alt: "فيروسات الحاسب"
 
 ### فيروس حصان طروادة (Trojans)
 
-![](image.webp)
-
 لعبة أو أداة مجانية في ظاهرها، وباب خلفي للمخترق في باطنها. تعرف على أنواع [فيروس حصان طروادة](https://datarecovery-sa.com/blog/trojan-horse-virus/) وطرق اكتشافه.
 
 ### برامج الفدية (Ransomware)
-
-![](image-1.webp)
 
 تشفر ملفاتك وتطلب مقابلا لفكها، وقد تهدد بنشرها. ظهرت في 48% من اختراقات البيانات التي حللها تقرير فيرايزون لعام 2026. اقرأ المزيد عن [فيروس الفدية (Ransomware) وأنواعه](https://datarecovery-sa.com/blog/ransomware-in-riyadh/).
 
