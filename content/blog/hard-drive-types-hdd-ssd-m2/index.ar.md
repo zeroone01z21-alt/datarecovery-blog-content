@@ -9,7 +9,7 @@ draft: false
 archived: false
 categories:
   - "ssd-nvme"
-featured_image: "_-hdd-ssd-m-2.webp"
+featured_image: "01-data-recovery-canva-pptx.webp"
 featured_image_alt: "انواع الهارد ديسك: HDD و SSD و M.2"
 ---
 
