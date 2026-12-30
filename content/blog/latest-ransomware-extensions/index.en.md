@@ -40,7 +40,7 @@ Qilin, also known as Agenda, is one of the two most active ransomware groups in 
 - **Free decryptor**: we found none
 - Qilin steals data before locking it, and Saudi companies have appeared among its claimed victims.
 
-**Read More**: [Qilin Ransomware](https://datarecovery-sa.com/blog/en/qilin-ransomware/)
+**Read More**: [n0n Ransomware](https://datarecovery-sa.com/blog/en/n0n-ransomware/)
 
 ### n0n ransomware
 
