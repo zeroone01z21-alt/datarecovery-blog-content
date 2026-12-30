@@ -21,6 +21,8 @@ By morning, customer files had been copied, the backups were gone, and a file ca
 
 **n0n ransom, or n0n ransomware, is an extortion operation that breaks in with stolen passwords, copies a company’s data and threatens to publish it.** 
 
+![N0n Ransomware message](nora-n0n-note-preview.webp)
+
 In some attacks it also locks files with the .n0n extension or deletes them together with the backups.
 
 The name is written with a zero between two small letters n. It isn’t related to older ransomware called “Non”, so a tool made for that one won’t open .n0n files.
@@ -96,7 +98,7 @@ The clearest signs are files ending in .n0n and a note called n0n_READ_ME.txt. L
 - Firewall rules that now block everything
 - An email saying that your data will be published
 
-**For IT teams**: check for svc_upd and svc_reg accounts, a startup entry named n0nNote, files ending in .n0n.tmp, and the folder C:\Users\Public\n0n\.
+**For IT teams**: check for svc_upd and svc_reg accounts, a startup entry named n0nNote, files ending in .n0n.tmp, and the folder C:\Users\Public\n0n.
 
 ## What if you received only an email?
 
