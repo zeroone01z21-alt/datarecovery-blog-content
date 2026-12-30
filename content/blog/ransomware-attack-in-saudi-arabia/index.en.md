@@ -15,6 +15,8 @@ featured_image_alt: "ransomware attack"
 
 **The right solution for a ransomware attack in Saudi Arabia depends on three questions: are your files locked, was your data stolen, and do you still have a clean backup? Isolate the affected devices first, then choose your path from those answers.**
 
+**Check us on Map**: [Data Recovery in Riyadh](https://maps.app.goo.gl/tKNTMQgHZKsZbS6Z7)
+
 ## First, answer these three questions
 
 **Do your files open?** If not, look for a ransom note and a new ending on the file names.
