@@ -1,6 +1,6 @@
 ---
-title: "Latest Ransomware & Ransomware Extensions List 2027"
-meta_title: "Latest Ransomware & Ransomware Extensions List 2027"
+title: "Latest Ransomware & Extensions List 2027"
+meta_title: "Latest Ransomware & Extensions List 2027"
 description: "The latest ransomware families to know at the end of 2026 include Qilin, The Gentlemen, n0n, Weaxor (.rox) and Sorry (.sorry)."
 focus_keyword: "Latest Ransomware"
 slug: "latest-ransomware-extensions"
