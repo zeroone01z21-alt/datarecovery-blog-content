@@ -46,7 +46,7 @@ People often say “WannaCry virus”, and that’s fine in everyday conversatio
 
 ## What Happened in the WannaCry Attack?
 
-The WannaCry ransomware attack began on the morning of Friday, 12 May 2017. By the next day, more than 230,000 computers had been reported infected.
+The WannaCry [Ransomware Attack in Saudi Arabia](https://datarecovery-sa.com/blog/en/ransomware-attack-in-saudi-arabia/) began on the morning of Friday, 12 May 2017. By the next day, more than 230,000 computers had been reported infected.
 
 The UK’s health service became the human face of the story. At least 81 of England’s 236 NHS trusts were affected, and about 19,000 appointments were cancelled. Behind each one was a patient who had been waiting to see a doctor.
 
