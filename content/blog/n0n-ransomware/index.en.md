@@ -27,7 +27,7 @@ In some attacks it also locks files with the .n0n extension or deletes them toge
 
 The name is written with a zero between two small letters n. It isn’t related to older ransomware called “Non”, so a tool made for that one won’t open .n0n files.
 
-n0n at a glance
+### n0n at a glance
 
 **When did it appear?** September 2026
 
@@ -47,13 +47,13 @@ n0n at a glance
 
 ## Is n0n really ransomware?
 
-Researchers don’t fully agree. CYFIRMA says it hasn’t found a working sample that locks files. 
+**Researchers don’t fully agree**. CYFIRMA says it hasn’t found a working sample that locks files. 
 
 SOCRadar recovered the code of n0n’s locking tool from a server that the attackers left exposed.
 
 For a victim, the practical answer is simple. Expect stolen data in every case, and check separately whether your files were locked or deleted.
 
-Read More: [Ransomware Type](https://datarecovery-sa.com/blog/en/ransomware-types/) 
+**Read More**: [Ransomware Type](https://datarecovery-sa.com/blog/en/ransomware-types/) 
 
 ### Who is behind n0n?
 
