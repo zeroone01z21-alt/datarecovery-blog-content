@@ -95,7 +95,7 @@ Public ransomware trackers still list Saudi companies among Qilin’s claimed vi
 
 For local organisations this matters on two fronts: business continuity and compliance. Saudi Arabia has strengthened its Essential Cybersecurity Controls (ECC). 
 
-A data leak after a ransomware attack can therefore create regulatory problems on top of the operational ones.
+A data leak after a [Ransomware Attack in Saudi Arabia](https://datarecovery-sa.com/blog/en/ransomware-attack-in-saudi-arabia/) can therefore create regulatory problems on top of the operational ones.
 
 **Read more about**: [Ransomware Types](https://datarecovery-sa.com/blog/en/ransomware-types/)
 
